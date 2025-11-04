@@ -661,7 +661,7 @@ async def TcPChaT(ip, port, AutHToKen, key, iv, LoGinDaTaUncRypTinG, ready_event
         await asyncio.sleep(reconnect_delay)
 
 async def MaiiiinE():
-    Uid , Pw = '3975302132','4068DC98972607B8A643650B7EEBC52F71890F11900A26DA44D17F9A98573539'
+    Uid , Pw = '4270734884','81D3E11EBAFA16E3292F3C197A0FC910304EF803B65AF2453F10D83FCA3188F4'
     
 
     open_id , access_token = await GeNeRaTeAccEss(Uid , Pw)
